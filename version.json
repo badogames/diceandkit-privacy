@@ -1,19 +1,17 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
+      "Sağ üstte ayarlar düğmesi: dil seçimi ve kurallar",
       "Gerçek bir lig sezonunda yarış: tüm ligler ve tüm zamanlar dahil",
-      "Puan tablosu ve sezonun en iyi maçı",
-      "Daha dengeli oyun stilleri, 11 kişide daha az kırmızı kart",
-      "Telefonda geri tuşu ve lacivert durum çubuğu"
+      "Daha dengeli oyun stilleri, 11 kişide daha az kırmızı kart"
     ],
     "en": [
+      "Settings button at the top right: language and rules",
       "Compete in a real league season, including all leagues and all time",
-      "League table and best match of the season",
-      "Better balanced play styles, fewer red cards in 11-a-side",
-      "Android back button and navy status bar"
+      "Better balanced play styles, fewer red cards in 11-a-side"
     ]
   },
   "force": false
