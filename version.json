@@ -1,15 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "7 yeni gol ve penaltı animasyonu: dönen topu tamamlama, verkaç, arka direk kafası, hızla kaçıp bitirme, ilk vuruşta füze, Panenka, kalecinin tuttuğu penaltı",
-      "Önceki sürümdeki 10 yeni müdahale ve kurtarış animasyonu"
+      "Özet izlerken sürpriz bozulmuyor: sadece oyuncular ve zarlar görünür, sonuç sonra",
+      "17 yeni özet animasyonu"
     ],
     "en": [
-      "7 new goal and penalty animations: rebound tap-in, one-two, back-post header, breakaway, first-time strike, Panenka, a penalty caught by the keeper",
-      "Plus the 10 new tackle and save animations from the previous version"
+      "No spoilers while clips play: only the players and dice are shown, the result comes after",
+      "17 new highlight animations"
     ]
   },
   "force": false
