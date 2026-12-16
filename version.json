@@ -1,17 +1,17 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Sağ üstte ayarlar düğmesi: dil seçimi ve kurallar",
-      "Gerçek bir lig sezonunda yarış: tüm ligler ve tüm zamanlar dahil",
-      "Daha dengeli oyun stilleri, 11 kişide daha az kırmızı kart"
+      "10 yeni animasyon: ayakta müdahale, pas arası, blok, kafayla uzaklaştırma, çizgiden çıkarma",
+      "Yeni kurtarışlar: direğin yanından çelme, yakın direkte blok, yumrukla uzaklaştırma",
+      "İki yeni faul ve kart sahnesi"
     ],
     "en": [
-      "Settings button at the top right: language and rules",
-      "Compete in a real league season, including all leagues and all time",
-      "Better balanced play styles, fewer red cards in 11-a-side"
+      "10 new animations: standing tackle, interception, blocked shot, headed clearance, cleared off the line",
+      "New saves: tipped round the post, near-post block, punched clear",
+      "Two new foul and card scenes"
     ]
   },
   "force": false
