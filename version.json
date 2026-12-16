@@ -1,17 +1,15 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "10 yeni animasyon: ayakta müdahale, pas arası, blok, kafayla uzaklaştırma, çizgiden çıkarma",
-      "Yeni kurtarışlar: direğin yanından çelme, yakın direkte blok, yumrukla uzaklaştırma",
-      "İki yeni faul ve kart sahnesi"
+      "7 yeni gol ve penaltı animasyonu: dönen topu tamamlama, verkaç, arka direk kafası, hızla kaçıp bitirme, ilk vuruşta füze, Panenka, kalecinin tuttuğu penaltı",
+      "Önceki sürümdeki 10 yeni müdahale ve kurtarış animasyonu"
     ],
     "en": [
-      "10 new animations: standing tackle, interception, blocked shot, headed clearance, cleared off the line",
-      "New saves: tipped round the post, near-post block, punched clear",
-      "Two new foul and card scenes"
+      "7 new goal and penalty animations: rebound tap-in, one-two, back-post header, breakaway, first-time strike, Panenka, a penalty caught by the keeper",
+      "Plus the 10 new tackle and save animations from the previous version"
     ]
   },
   "force": false
