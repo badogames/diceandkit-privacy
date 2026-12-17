@@ -1,15 +1,15 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
+  "versionCode": 14,
+  "versionName": "1.0.13",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Daha gerçekçi lig sezonları ve büyük zarlar",
-      "Mağazada 50 jetondan yeni ürünler"
+      "Zarlar yine köşede, şut anında ağır çekim",
+      "Puanlar ve sonuç videonun altında"
     ],
     "en": [
-      "More realistic league seasons and big dice",
-      "New shop items from 50 coins"
+      "Dice back in the corner, slow motion at the shot",
+      "Points and result under the clip"
     ]
   },
   "force": false
