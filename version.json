@@ -1,17 +1,15 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
+  "versionCode": 12,
+  "versionName": "1.0.11",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Daha sade ana ekran, ayarlar dişli düğmesinde",
-      "Yeni maç istatistikleri: gol, xG, şut, kurtarış, kart, puan, uyum",
-      "Güncelleme bildirimi daha güvenilir"
+      "Oyuncu havuzunu seç: lig ve dönem ya da tek bir sezon",
+      "Daha sade ana ekran ve yeni maç istatistikleri"
     ],
     "en": [
-      "Cleaner home screen, settings behind the gear button",
-      "New match statistics: goals, xG, shots, saves, cards, ratings, links",
-      "More reliable update notice"
+      "Choose your player pool: a league and an era or a single season",
+      "Cleaner home screen and new match statistics"
     ]
   },
   "force": false
