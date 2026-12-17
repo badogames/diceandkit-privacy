@@ -1,15 +1,17 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
+  "versionCode": 11,
+  "versionName": "1.0.10",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Özet izlerken sürpriz bozulmuyor: sadece oyuncular ve zarlar görünür, sonuç sonra",
-      "17 yeni özet animasyonu"
+      "Daha sade ana ekran, ayarlar dişli düğmesinde",
+      "Yeni maç istatistikleri: gol, xG, şut, kurtarış, kart, puan, uyum",
+      "Güncelleme bildirimi daha güvenilir"
     ],
     "en": [
-      "No spoilers while clips play: only the players and dice are shown, the result comes after",
-      "17 new highlight animations"
+      "Cleaner home screen, settings behind the gear button",
+      "New match statistics: goals, xG, shots, saves, cards, ratings, links",
+      "More reliable update notice"
     ]
   },
   "force": false
