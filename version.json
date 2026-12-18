@@ -1,15 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
+  "versionCode": 15,
+  "versionName": "1.0.14",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Zarlar yine köşede, şut anında ağır çekim",
-      "Puanlar ve sonuç videonun altında"
+      "Ses geldi: düdük, şut, file ve tribün",
+      "Ayarlarda Ses açık/kapalı"
     ],
     "en": [
-      "Dice back in the corner, slow motion at the shot",
-      "Points and result under the clip"
+      "Sound is here: whistles, kicks, the net and the crowd",
+      "Sound on/off in Settings"
     ]
   },
   "force": false
