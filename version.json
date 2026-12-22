@@ -1,15 +1,15 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
+  "versionCode": 18,
+  "versionName": "1.0.17",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "65 yeni özet animasyonu",
-      "Her sonu zar belirler: gol, kurtarış, aut, direk ya da blok"
+      "Online maç: dereceli puan, sıralama ve haftalık etkinlik",
+      "Rekorlarım, 300 yeni animasyon ve yeni stadyum"
     ],
     "en": [
-      "65 new highlight animations",
-      "The dice decide every ending: goal, save, miss, post or block"
+      "Online match: ranked rating, leaderboards and a weekly event",
+      "My records, 300 new animations and a new stadium"
     ]
   },
   "force": false
