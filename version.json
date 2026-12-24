@@ -1,15 +1,15 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
+  "versionCode": 19,
+  "versionName": "1.0.18",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Online maç: dereceli puan, sıralama ve haftalık etkinlik",
-      "Rekorlarım, 300 yeni animasyon ve yeni stadyum"
+      "Sezon sonucu en başta, büyük şampiyonluk ekranı",
+      "Mağazada zarları almadan önce dene; oyuncu adları düzeldi"
     ],
     "en": [
-      "Online match: ranked rating, leaderboards and a weekly event",
-      "My records, 300 new animations and a new stadium"
+      "Season result first, with a big champions screen",
+      "Try dice in the shop before you buy; player names fixed"
     ]
   },
   "force": false
