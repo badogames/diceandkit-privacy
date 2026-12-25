@@ -1,15 +1,15 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.18",
+  "versionCode": 20,
+  "versionName": "1.0.19",
   "url": "https://play.google.com/store/apps/details?id=com.diceandkit.game",
   "notes": {
     "tr": [
-      "Sezon sonucu en başta, büyük şampiyonluk ekranı",
-      "Mağazada zarları almadan önce dene; oyuncu adları düzeldi"
+      "Yeni ana menü: oyuncuların senin formanla antrenmanda",
+      "Daha kısa 1v1 ve online maç sonuçları"
     ],
     "en": [
-      "Season result first, with a big champions screen",
-      "Try dice in the shop before you buy; player names fixed"
+      "New main menu: your players train in your kit",
+      "Shorter 1v1 and online match results"
     ]
   },
   "force": false
